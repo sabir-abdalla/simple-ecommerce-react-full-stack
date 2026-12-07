@@ -4,7 +4,7 @@ A boilerplate for building a full-stack web application using React 19, Node.js,
 https://hackernoon.com/full-stack-web-application-using-react-node-js-express-and-webpack-97dbd5b9d708
 
 Requires Node.js 20 or later.
-Live demo - 
+**[Live demo](https://simple-ecommerce-react-full-stack.onrender.com/)**
 
 ## Folder structure
 
