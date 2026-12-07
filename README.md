@@ -5,6 +5,28 @@ through a checkout that posts to an Express API.
 
 **Live demo:** https://simple-ecommerce-react-full-stack.onrender.com/
 
+## Where this started
+
+This project began as the [HackerNoon full-stack tutorial](https://hackernoon.com/full-stack-web-application-using-react-node-js-express-and-webpack-97dbd5b9d708)
+by Sandeep Raveesh. That tutorial is a boilerplate: it wires React, Express and
+Webpack together and proves the plumbing works by calling `GET /api/getUsername`
+and greeting whoever runs the server. It ships no product data, no routing and
+nothing to click.
+
+I kept its folder layout, build pipeline and the `getUsername` endpoint, and
+expanded the skeleton into a shop. Roughly, what changed:
+
+| The 2018 boilerplate | What I built on top of it |
+|---|---|
+| `GET /api/getUsername`, a greeting that proves the API works | `GET /api/products` serving a six-product catalogue, plus `POST /api/checkout` returning an order reference |
+| One page rendering that greeting | Three routes (`/`, `/cart`, `/checkout`) sharing cart state through `App.js` |
+| React 16 with `ReactDOM.render` | React 19 with `createRoot` and hooks |
+| Webpack 4 (`url-loader`, `clean-webpack-plugin`) | Webpack 5 with asset modules and `output.clean` |
+| Express 4 | Express 5 |
+| ESLint 8 with an Airbnb config | ESLint 9 flat config |
+
+The walkthrough below covers the storefront as it stands now, step by step.
+
 ## How it works
 
 ### 1. Browse the store
