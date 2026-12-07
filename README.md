@@ -3,7 +3,7 @@
 A small but complete storefront: browse a product catalogue, build a cart, and pay
 through a checkout that posts to an Express API.
 
-**Live demo:** https://simple-ecommerce-react-full-stack.onrender.com/
+**[Live demo](https://simple-ecommerce-react-full-stack.onrender.com)**
 
 ## Where this started
 
