@@ -32,4 +32,6 @@ app.post('/api/checkout', (req, res) => {
   }, 1500); // 1.5 second fake processing time
 });
 
-app.listen(8080, () => console.log('Server running on port 8080!'));
+// Render (and most hosts) inject the port to bind to via PORT.
+const port = process.env.PORT || 8080;
+app.listen(port, () => console.log(`Server running on port ${port}!`));
